@@ -6551,6 +6551,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21156900331",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 15,
+      "name": "Trail dans l'apr\u00e8s-midi",
+      "subtype": "TrailRun",
+      "type": "TrailRun",
+      "url": "https://www.strava.com/activities/21202821900",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12711,6 +12720,15 @@
           "distance": 34685.4,
           "elevation_gain": 781.0,
           "moving_time": 12749.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21202821900"
+          ],
+          "count": 1,
+          "distance": 7010.2,
+          "elevation_gain": 238.0,
+          "moving_time": 3100.0
         }
       },
       "Walk": {
@@ -12735,7 +12753,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:52:52.479750+00:00",
+  "generated_at": "2026-12-03T17:02:08.922230+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/46937806",
   "repo": "erwan-b/git-sweaty",
