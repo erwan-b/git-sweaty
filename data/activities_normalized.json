@@ -9475,5 +9475,18 @@
     "start_date_local": "2026-12-02T15:01:38Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 9156.6,
+    "elevation_gain": 336.0,
+    "id": "21224827562",
+    "moving_time": 4052.0,
+    "name": "Trail le midi",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-04T11:37:16Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
