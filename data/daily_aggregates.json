@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:15:48.695121+00:00",
+  "generated_at": "2026-12-08T03:59:51.876555+00:00",
   "years": {
     "2019": {
       "NordicSki": {
@@ -5721,6 +5721,15 @@
           "distance": 10280.2,
           "elevation_gain": 51.0,
           "moving_time": 3690.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21263116477"
+          ],
+          "count": 1,
+          "distance": 7281.1,
+          "elevation_gain": 49.0,
+          "moving_time": 2609.0
         }
       },
       "Snowboard": {
