@@ -6587,6 +6587,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21290647389",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 16,
+      "name": "Course \u00e0 pied dans l'apr\u00e8s-midi",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21334215232",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12328,6 +12337,15 @@
           "distance": 5031.4,
           "elevation_gain": 33.0,
           "moving_time": 1741.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21334215232"
+          ],
+          "count": 1,
+          "distance": 15238.5,
+          "elevation_gain": 84.0,
+          "moving_time": 5498.0
         }
       },
       "Snowboard": {
@@ -12807,7 +12825,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:50:01.639899+00:00",
+  "generated_at": "2026-12-14T05:26:39.381458+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/46937806",
   "repo": "erwan-b/git-sweaty",
