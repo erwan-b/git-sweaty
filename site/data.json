@@ -6596,6 +6596,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21334215232",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 9,
+      "name": "Sortie v\u00e9lo le matin",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21339513462",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11479,6 +11488,15 @@
           "distance": 25028.8,
           "elevation_gain": 171.0,
           "moving_time": 4914.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21339513462"
+          ],
+          "count": 1,
+          "distance": 6336.0,
+          "elevation_gain": 33.0,
+          "moving_time": 1167.0
         }
       },
       "Run": {
@@ -12825,7 +12843,7 @@
       }
     }
   },
-  "generated_at": "2026-12-14T05:26:39.381458+00:00",
+  "generated_at": "2026-12-15T11:51:20.859962+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/46937806",
   "repo": "erwan-b/git-sweaty",
