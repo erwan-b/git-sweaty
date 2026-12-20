@@ -9540,5 +9540,18 @@
     "start_date_local": "2026-12-14T09:09:46Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 15389.2,
+    "elevation_gain": 85.0,
+    "id": "21412348153",
+    "moving_time": 5708.0,
+    "name": "Course \u00e0 pied dans l'apr\u00e8s-midi",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-20T16:14:52Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
