@@ -9566,5 +9566,18 @@
     "start_date_local": "2026-12-22T15:24:15Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 4858.6,
+    "elevation_gain": 146.0,
+    "id": "21466969386",
+    "moving_time": 2058.0,
+    "name": "Trail dans l'apr\u00e8s-midi",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-25T16:58:08Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
